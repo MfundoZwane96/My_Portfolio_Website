@@ -1506,3 +1506,213 @@ HERO
     font-size: 28px;
     margin-bottom: 25px;
 }
+
+/* =====================================
+   QUALIFICATIONS & CERTIFICATES
+===================================== */
+
+.qualifications {
+    padding: 80px 8%;
+    background: #0F172A;
+    min-height: 100vh;
+}
+
+/* PAGE INTRODUCTION */
+
+.qualification-intro {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.qualification-intro h4 {
+    color: #38BDF8;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.qualification-intro h1 {
+    color: #F8FAFC;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.qualification-intro p {
+    color: #94A3B8;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* SECTION */
+
+.qualification-section {
+    max-width: 1100px;
+    margin: 0 auto 45px;
+    padding: 0;
+}
+
+.qualification-section h2 {
+    color: #38BDF8;
+    font-size: 25px;
+    margin-bottom: 25px;
+    border-left: 4px solid #38BDF8;
+    padding-left: 15px;
+}
+
+/* CARD GRID */
+
+.qualification-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* QUALIFICATION CARD */
+
+.qualification-card {
+    background: #1E293B;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(56, 189, 248, 0.15);
+    transition: 0.3s ease;
+}
+
+.qualification-card:hover {
+    transform: translateY(-7px);
+    border-color: #38BDF8;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ICON */
+
+.qualification-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(56, 189, 248, 0.12);
+    color: #38BDF8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+/* CARD TEXT */
+
+.qualification-card h3 {
+    color: #F8FAFC;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.qualification-card p {
+    color: #94A3B8;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.qualification-card span {
+    display: inline-block;
+    color: #38BDF8;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .qualifications {
+        padding: 60px 5%;
+    }
+
+    .qualification-intro h1 {
+        font-size: 28px;
+    }
+
+    .qualification-section h2 {
+        font-size: 21px;
+    }
+
+    .qualification-card {
+        padding: 25px;
+    }
+
+}
+
+/* =====================================
+   QUALIFICATION ACTION BUTTONS
+===================================== */
+
+.qualification-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.qualification-buttons .btn {
+    flex: 1;
+    min-width: 135px;
+    min-height: 44px;
+    padding: 11px 14px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+/* VIEW BUTTON */
+
+.qualification-buttons .btn-outline {
+    background: transparent;
+    color: #38BDF8;
+    border: 1px solid #38BDF8;
+}
+
+.qualification-buttons .btn-outline:hover {
+    background: #38BDF8;
+    color: #0F172A;
+    transform: translateY(-3px);
+}
+
+/* DOWNLOAD BUTTON */
+
+.qualification-buttons .btn:not(.btn-outline) {
+    background: #38BDF8;
+    color: #0F172A;
+    border: 1px solid #38BDF8;
+}
+
+.qualification-buttons .btn:not(.btn-outline):hover {
+    background: #0EA5E9;
+    border-color: #0EA5E9;
+    transform: translateY(-3px);
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .qualification-buttons {
+        flex-direction: column;
+    }
+
+    .qualification-buttons .btn {
+        width: 100%;
+    }
+
+}
+
+
